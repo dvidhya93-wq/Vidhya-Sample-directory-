@@ -1,6 +1,6 @@
 ---
 title: Withdraw cash from an ATM
-parent: README
+parent: Sample Directory
 nav_order: 3
 ---
 
