@@ -1,6 +1,6 @@
 ---
 title: Cardamom and ginger tea
-parent: README
+parent: Sample Directory
 nav_order: 1
 ---
 
