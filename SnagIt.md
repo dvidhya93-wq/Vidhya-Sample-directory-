@@ -1,6 +1,6 @@
 ---
 title: SangIt
-parent: README
+parent: Sample Directory
 nav_order: 2
 ---
 
